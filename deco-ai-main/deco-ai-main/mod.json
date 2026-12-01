@@ -1,0 +1,86 @@
+{
+	"geode": "5.11.2",
+	"gd": {
+		"win": "2.2081",
+		"android": "2.2081",
+		"mac": "2.2081",
+		"ios": "2.2081"
+	},
+	"id": "purplepasta.deco-ai",
+	"name": "Deco AI",
+	"version": "v3.1.0",
+	"developer": "purplepasta",
+	"description": "Decorates your blocks the way creators do: clean outlines, corners, evenly spaced details. Fully offline.",
+	"tags": ["editor", "enhancement"],
+	"settings": {
+		"fills": {
+			"name": "Block fills",
+			"description": "Put the learned block fill (the block's base) on every selected block.",
+			"type": "bool",
+			"default": true
+		},
+		"outlines": {
+			"name": "Outlines",
+			"description": "Tile the outline style along every exposed edge.",
+			"type": "bool",
+			"default": true
+		},
+		"corners": {
+			"name": "Corners",
+			"description": "Put corner pieces on outer corners.",
+			"type": "bool",
+			"default": true
+		},
+		"edge-details": {
+			"name": "Edge details",
+			"description": "Place details just inside the edges, evenly spaced.",
+			"type": "bool",
+			"default": true
+		},
+		"bottom-details": {
+			"name": "Details on undersides",
+			"description": "Also put edge details along the bottoms of blocks.",
+			"type": "bool",
+			"default": true
+		},
+		"interior": {
+			"name": "Interior details",
+			"description": "A few quiet details deep inside large block masses.",
+			"type": "bool",
+			"default": true
+		},
+		"large-pieces": {
+			"name": "Large pieces",
+			"description": "Big pieces, only where they fit completely inside the blocks.",
+			"type": "bool",
+			"default": true
+		},
+		"density": {
+			"name": "Detail density",
+			"description": "How busy edge details and interior details get. Outlines and corners are not affected.",
+			"type": "float",
+			"default": 0.6,
+			"min": 0.0,
+			"max": 1.0,
+			"control": {
+				"slider": true,
+				"slider-step": 0.05,
+				"input": true
+			}
+		},
+		"keep-groups": {
+			"name": "Keep group IDs",
+			"description": "Copy the group IDs of your example pieces onto generated deco. Off by default so generated deco isn't moved by your triggers.",
+			"type": "bool",
+			"default": false
+		},
+		"max-objects": {
+			"name": "Max objects per run",
+			"description": "Safety cap on how many objects one press of Deco! can place.",
+			"type": "int",
+			"default": 5000,
+			"min": 100,
+			"max": 80000
+		}
+	}
+}
